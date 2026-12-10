@@ -1,0 +1,8 @@
+{
+  "appId": "uy.judoolimpia.evaluaciones",
+  "appName": "Exámenes Judo",
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "force"
+  }
+}

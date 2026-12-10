@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Exámenes Judo</string>
+    <string name="title_activity_main">Exámenes Judo</string>
+    <string name="package_name">uy.judoolimpia.evaluaciones</string>
+    <string name="custom_url_scheme">uy.judoolimpia.evaluaciones</string>
+</resources>

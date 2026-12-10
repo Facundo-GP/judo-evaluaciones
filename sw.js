@@ -1,8 +1,9 @@
 // Cambiá la versión cada vez que publiques cambios, así los celulares bajan la versión nueva.
-const VERSION = "v2";
+const VERSION = "v3";
 const CACHE = "judo-evaluaciones-" + VERSION;
 const FILES = [
-  "./", "index.html", "app.js", "grades.js", "style.css", "criteria.css", "ajustes.css",
+  "./", "index.html", "app.js", "grades.js", "style.css", "criteria.css", "ajustes.css", "fonts.css",
+  "fonts/DMSans-latin-1.woff2", "fonts/DMSans-latin-ext-0.woff2", "fonts/Manrope-latin-3.woff2", "fonts/Manrope-latin-ext-2.woff2",
   "judo-logo.webp", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "icons/apple-touch-icon.png"
 ];
@@ -22,17 +23,6 @@ self.addEventListener("activate", e => {
 self.addEventListener("fetch", e => {
   if (e.request.method !== "GET") return;
   const url = new URL(e.request.url);
-  // Tipografías de Google: se guardan la primera vez que hay internet.
-  if (url.hostname === "fonts.googleapis.com" || url.hostname === "fonts.gstatic.com") {
-    e.respondWith(caches.open(CACHE).then(async c => {
-      const hit = await c.match(e.request);
-      if (hit) return hit;
-      const res = await fetch(e.request);
-      if (res.ok) c.put(e.request, res.clone());
-      return res;
-    }));
-    return;
-  }
   if (url.origin !== self.location.origin) return;
   // Archivos propios: primero la copia guardada, así anda sin internet.
   e.respondWith(

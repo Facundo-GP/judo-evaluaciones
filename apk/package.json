@@ -1,0 +1,17 @@
+{
+  "name": "judo-evaluaciones-apk",
+  "private": true,
+  "description": "Empaqueta la app web de la carpeta de arriba como APK de Android (Capacitor).",
+  "scripts": {
+    "build": "bash ./build-apk.sh"
+  },
+  "dependencies": {
+    "@capacitor/android": "9.1.1",
+    "@capacitor/core": "9.1.1",
+    "@capacitor/filesystem": "9.0.0",
+    "@capacitor/share": "9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.1.1"
+  }
+}
