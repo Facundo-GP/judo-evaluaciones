@@ -1,8 +1,8 @@
 // Cambiá la versión cada vez que publiques cambios, así los celulares bajan la versión nueva.
-const VERSION = "v1";
+const VERSION = "v2";
 const CACHE = "judo-evaluaciones-" + VERSION;
 const FILES = [
-  "./", "index.html", "app.js", "grades.js", "style.css", "criteria.css",
+  "./", "index.html", "app.js", "grades.js", "style.css", "criteria.css", "ajustes.css",
   "judo-logo.webp", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "icons/apple-touch-icon.png"
 ];

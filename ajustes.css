@@ -1,0 +1,24 @@
+/* Ajustes para celular y tablet (no es parte del diseño original de websim). */
+
+/* Lista: nombre arriba; grado y fecha abajo; el resultado siempre visible */
+.exam-list{grid-template-columns:minmax(0,1fr)}
+.exam-card{min-width:0}
+.card-main{flex:1 1 auto}
+.card-main>span:last-child{min-width:0}
+.card-name,.card-meta{display:block}
+.card-open{flex:0 0 auto}
+@media(max-width:400px){.chevron{display:none}.card-open{gap:0}}
+
+/* Tablet: letra más grande y botones cómodos para el dedo */
+@media(min-width:700px){
+  body{font-size:16px}
+  .exam-card{padding:20px 22px}
+  .card-name{font-size:19px}
+  .card-meta{font-size:14px}
+  .result-pill{font-size:13px;padding:8px 13px}
+  .criterion{min-height:62px;padding:6px 0}
+  .criterion-name{font-size:16px}
+  .criterion-status{gap:6px;padding:4px;border-radius:10px}
+  .status-choice{min-width:54px;min-height:46px;font-size:17px;border-radius:8px}
+  .text-btn{font-size:14px;padding:10px 4px}
+}
